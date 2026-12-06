@@ -1,0 +1,17 @@
+/*
+Theme Name: Minimal Blog
+Theme URI: https://wordpress.org/themes/
+Author: Antigravity Team
+Author URI: https://wordpress.org/
+Description: A modern, minimalist, lightweight, and responsive WordPress blog theme built for clean readability, fast loading, and timeless typography.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: minimal-blog
+Tags: blog, clean, minimalist, two-columns, right-sidebar, custom-menu, featured-images, threaded-comments, translation-ready
+*/
+
+/* Core theme styles are loaded from assets/css/main.css */

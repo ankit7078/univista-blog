@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Univista EdTech - Header Preview</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <style>
+        /* Test indicator styles for demoing the dropdown state as shown in screenshot */
+        .preview-controls {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 8px 16px;
+            font-size: 13px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .preview-controls button {
+            background: #00B8D1;
+            color: #fff;
+            border: none;
+            padding: 5px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        .preview-controls button:hover {
+            background: #009eb3;
+        }
+
+        .preview-controls button.secondary {
+            background: #334155;
+            color: #e2e8f0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="preview-controls">
+        <span>Preview Controls:</span>
+        <button onclick="document.getElementById('menuItemTrending').classList.toggle('is-open');">Toggle 'Trending
+            Courses' Dropdown</button>
+        <button onclick="document.getElementById('menuItemAbout').classList.toggle('is-open');">Toggle 'About'
+            Dropdown</button>
+        <button class="secondary"
+            onclick="const a = document.getElementById('headerActions'); a.style.display = a.style.display === 'none' ? 'flex' : 'none';">Toggle
+            Search/Demo Actions</button>
+    </div>
+
+    <header id="masthead" class="site-header univista-header">
+        <div class="header-inner container-fluid">
+            <!-- Site Logo / Branding -->
+            <div class="site-branding">
+                <a href="#" class="custom-logo-link univista-logo-link" rel="home">
+                    <img src="assets/images/univista-header-logo.png" alt="Univista EdTech" class="univista-header-logo"
+                        width="180" height="45">
+                </a>
+            </div>
+
+            <!-- Primary Navigation -->
+            <nav id="site-navigation" class="primary-navigation" aria-label="Main Menu">
+                <ul id="primary-menu" class="nav-menu univista-menu">
+                    <li class="current-menu-item">
+                        <a href="#">Home</a>
+                    </li>
+                    <li class="menu-item-has-children" id="menuItemAbout">
+                        <a href="#about">
+                            <span>About</span>
+                            <svg class="dropdown-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                aria-hidden="true">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <ul class="sub-menu">
+                            <li><a href="#our-story">Our Story</a></li>
+                            <li><a href="#founder">Founder</a></li>
+                            <li><a href="#leadership-nexus">Leadership Nexus</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#admission">
+                            <span>Admission</span>
+                            <svg class="dropdown-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                aria-hidden="true">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <ul class="sub-menu">
+                            <li><a href="#admission-process">Admission Procedure</a></li>
+                            <li><a href="#eligibility">Eligibility &amp; Criteria</a></li>
+                            <li><a href="#scholarships">Scholarships &amp; Grants</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#programs">
+                            <span>Programs</span>
+                            <svg class="dropdown-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                aria-hidden="true">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <ul class="sub-menu">
+                            <li><a href="#undergraduate">Undergraduate Programs</a></li>
+                            <li><a href="#postgraduate">Postgraduate Programs</a></li>
+                            <li><a href="#executive">Executive Education</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#placement-internships">
+                            <span>Placement & Internships</span>
+                            <svg class="dropdown-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                aria-hidden="true">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <ul class="sub-menu">
+                            <li><a href="#placement-records">Placement Records</a></li>
+                            <li><a href="#recruiting-partners">Recruiting Partners</a></li>
+                            <li><a href="#internship-cell">Internship Cell</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#contact">Contact Us</a>
+                    </li>
+                    <li class="menu-item-has-children menu-item-trending" id="menuItemTrending">
+                        <a href="#trending-courses" class="trending-pill-link">
+                            <span>Trending Courses</span>
+                            <svg class="dropdown-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                aria-hidden="true">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <ul class="sub-menu">
+                            <li><a href="#course-fullstack">Full Stack Web Development</a></li>
+                            <li><a href="#course-datascience">Data Science &amp; AI</a></li>
+                            <li><a href="#course-cybersecurity">Cybersecurity Specialist</a></li>
+                            <li><a href="#course-cloud">Cloud Solutions Architect</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Right Actions: Search Circle + Demo Portal Button + Mobile Toggle -->
+            <div class="header-actions" id="headerActions">
+                <button class="search-toggle-btn header-search-circle-btn" aria-label="Search" title="Search">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#125065" stroke-width="2.3"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7.5"></circle>
+                        <line x1="21" y1="21" x2="16.5" y2="16.5"></line>
+                    </svg>
+                </button>
+
+                <a href="#demo-portal" class="header-demo-portal-btn">
+                    <span>Demo Portal</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+
+                <button class="mobile-menu-toggle" aria-controls="site-navigation" aria-expanded="false"
+                    aria-label="Open Navigation Menu">
+                    <span class="hamburger-box">
+                        <span class="hamburger-inner"></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Collapsible Search Bar -->
+        <div class="header-search-bar" id="headerSearchBar">
+            <div class="container search-bar-container">
+                <form role="search" method="get" class="search-form" action="#">
+                    <input type="search" class="search-field" placeholder="Search courses, articles, topics..." value=""
+                        name="s">
+                    <button type="submit" class="search-submit">Search</button>
+                </form>
+                <button type="button" class="search-close-btn" id="searchCloseBtn"
+                    aria-label="Close search">&times;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Content (matching screenshot with "Our Blogs") -->
+    <main class="site-main">
+        <div class="container">
+            <header class="blog-page-header">
+                <h1 class="page-main-title">Our Blogs</h1>
+            </header>
+            <div class="blog-cards-grid">
+                <article class="blog-card">
+                    <div class="blog-card-media">
+                        <img src="assets/images/promotion-puzzle.jpg" alt="Blog post" class="img-fluid">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="category-badge">Education</span>
+                        <h2 class="blog-card-title"><a href="#">Innovations in EdTech: Bridging the Industry-Academia
+                                Gap</a></h2>
+                        <p class="blog-card-excerpt">Discover how modern hands-on curriculum and industry partnerships
+                            empower students with real-world skills.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Table Format Preview Section -->
+            <div class="article-body" style="margin-top: 3.5rem; max-width: 900px;">
+                <h2 style="font-size: 1.5rem; color: #125065; margin-bottom: 0.5rem;">Program Comparison Table</h2>
+                <p style="color: #64748b; font-size: 0.95rem; margin-bottom: 1rem;">Example table formatted with Univista EdTech brand styles and responsive container.</p>
+
+                <figure class="wp-block-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Course Name</th>
+                                <th>Specialization</th>
+                                <th>Duration</th>
+                                <th>Eligibility</th>
+                                <th class="has-text-align-right">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Online MBA</strong></td>
+                                <td>Strategic Management &amp; Leadership</td>
+                                <td>24 Months</td>
+                                <td>Graduation (50%+)</td>
+                                <td class="has-text-align-right"><span style="background: #e6f6f7; color: #125065; padding: 2px 8px; border-radius: 4px; font-weight: 600; font-size: 0.82rem;">Admissions Open</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Full Stack Web Dev</strong></td>
+                                <td>MERN Stack &amp; Cloud Architecture</td>
+                                <td>6 Months</td>
+                                <td>Any Stream</td>
+                                <td class="has-text-align-right"><span style="background: #e6f6f7; color: #125065; padding: 2px 8px; border-radius: 4px; font-weight: 600; font-size: 0.82rem;">Admissions Open</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Data Science &amp; AI</strong></td>
+                                <td>Machine Learning &amp; Deep Learning</td>
+                                <td>9 Months</td>
+                                <td>B.Tech / BCA / B.Sc</td>
+                                <td class="has-text-align-right"><span style="background: #e6f6f7; color: #125065; padding: 2px 8px; border-radius: 4px; font-weight: 600; font-size: 0.82rem;">Admissions Open</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cybersecurity Specialist</strong></td>
+                                <td>Ethical Hacking &amp; Network Defense</td>
+                                <td>6 Months</td>
+                                <td>Basic Networking</td>
+                                <td class="has-text-align-right"><span style="background: #f1f5f9; color: #475569; padding: 2px 8px; border-radius: 4px; font-weight: 600; font-size: 0.82rem;">Upcoming Batch</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <figcaption>Univista EdTech &bull; 2026 Academic Programs &amp; Admission Criteria</figcaption>
+                </figure>
+
+                <!-- FAQ Accordion Preview Section -->
+                <section class="blog-faq-section" itemscope itemtype="https://schema.org/FAQPage">
+                    <h3 class="faq-section-title"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> Frequently Asked Questions</h3>
+                    <div class="faq-accordion">
+                        <details class="faq-item is-open" open itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <summary class="faq-question">
+                                <span class="faq-question-text" itemprop="name">Is an Online MBA degree valid for career promotions?</span>
+                                <span class="faq-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                            </summary>
+                            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div class="faq-answer-inner" itemprop="text">
+                                    <p>Yes. Recognized online MBA programs accredited by UGC-DEB and AICTE hold the exact same academic equivalence as conventional on-campus degrees. Leading multinational companies and Fortune 500 corporations actively recognize these qualifications for internal appraisals, salary increments, and leadership promotions.</p>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <summary class="faq-question">
+                                <span class="faq-question-text" itemprop="name">How flexible are the class schedules for working professionals?</span>
+                                <span class="faq-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                            </summary>
+                            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div class="faq-answer-inner" itemprop="text">
+                                    <p>Our online programs are engineered specifically for working professionals. You get access to live weekend sessions, 24/7 on-demand recorded lectures, self-paced digital courseware, and dedicated mentor support so you can learn without pausing your full-time job.</p>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <summary class="faq-question">
+                                <span class="faq-question-text" itemprop="name">What are the eligibility requirements for admission?</span>
+                                <span class="faq-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                            </summary>
+                            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div class="faq-answer-inner" itemprop="text">
+                                    <p>Candidates must hold a Bachelor’s degree in any discipline from a recognized university with a minimum aggregate score of 50% (45% for reserved categories). Prior work experience is beneficial but not mandatory for executive programs.</p>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pre-Footer Callout / Free Trial Banner -->
+    <section class="footer-callout-section" aria-label="Free Trial Banner">
+        <div class="container footer-callout-container">
+            <div class="footer-callout-card">
+                <!-- Left Watermark Icon -->
+                <div class="callout-watermark" aria-hidden="true">
+                    <img src="assets/images/univista-u-watermark.png" alt="" class="watermark-img" width="280"
+                        height="278">
+                </div>
+
+                <!-- Centered Banner Content -->
+                <div class="callout-content-centered">
+                    <h2 class="callout-heading">
+                        Join Us by Creating Account or<br>
+                        Start a Free Trial
+                    </h2>
+                    <p class="callout-description">
+                        At Univista EdTech, we believe that higher education should not be a pause in your career—it
+                        should be a powerful step forward.
+                    </p>
+                    <div class="callout-actions">
+                        <a href="#demo-trial" class="callout-btn btn-filled">
+                            <span>Start Demo Trial</span>
+                            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a href="#contact-us" class="callout-btn btn-outlined">
+                            <span>Contact Us</span>
+                            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Black Footer -->
+    <footer id="colophon" class="site-footer univista-footer">
+        <div class="container footer-main-container">
+            <!-- Main Top Row: Logo | Menu Links | Social Icons -->
+            <div class="footer-main-row">
+                <!-- Footer Branding -->
+                <div class="footer-branding">
+                    <a href="#" class="footer-logo-link" rel="home">
+                        <img src="assets/images/univista-logo-white.png" alt="Univista EdTech"
+                            class="univista-footer-logo" width="155" height="34">
+                    </a>
+                </div>
+
+                <!-- Footer Horizontal Navigation -->
+                <nav class="footer-navigation" aria-label="Footer Navigation">
+                    <ul class="footer-menu-links">
+                        <li><a href="#our-story">Our Story</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#student-vibes">Student Vibes</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#connect">Connect</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Social Media Icons -->
+                <div class="footer-social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
+                        aria-label="Facebook">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z" />
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
+                        aria-label="Instagram">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Horizontal Divider Line -->
+            <hr class="footer-separator" aria-hidden="true">
+
+            <!-- Bottom Copyright Row -->
+            <div class="footer-bottom-row">
+                <p class="footer-copyright-text">
+                    Copyright &copy; 2025 | Univista Global Tech Private Limited | All Rights Reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Left Floating Sticky Tab: Download Brochure -->
+    <a href="#download-brochure" class="sticky-side-tab sticky-tab-left" id="btnDownloadBrochure"
+        aria-label="Download Brochure">
+        <span>Download Brochure</span>
+    </a>
+
+    <!-- Right Floating Sticky Tab: Enquire Now -->
+    <a href="#enquire-now" class="sticky-side-tab sticky-tab-right" id="btnEnquireNow" aria-label="Enquire Now">
+        <span>Enquire Now</span>
+    </a>
+
+    <!-- Floating Circular Back-to-Top Button -->
+    <button class="floating-back-to-top is-visible" id="floatingBackToTop" aria-label="Back to top" title="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
